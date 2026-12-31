@@ -1,230 +1,129 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#6b1238">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff8ec">
 <title>Zeevika &amp; Suresh | Wedding Invitation</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--wine:#70163c;--gold:#c49b35;--deep:#4d1730;--green:#174b3b}
+:root{--wine:#790b3b;--gold:#d7aa28;--cream:#fff8ec}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#fffaf1;color:var(--deep);font-family:'Cormorant Garamond',serif}
-main{width:min(100%,691px);margin:auto;padding-bottom:36px}
-[hidden]{display:none!important}
-.page{position:relative;margin:0 auto 22px;line-height:0}
-.page>img{display:block;width:100%;height:auto}
-.hero{margin:0;min-height:100svh;background:#f8eed7}
-.hero>img{width:100%;height:100svh;object-fit:cover}
-.hero .logo-ring{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:31%;aspect-ratio:1;border-radius:50%;background:#f8efd9;border:5px double var(--gold);display:grid;place-items:center;box-shadow:0 4px 18px #55351c33}
-.hero .logo-ring img{width:84%;height:84%;border-radius:50%;object-fit:cover;object-position:center;display:block}
-.hero .open{position:absolute;left:12%;right:12%;bottom:7%;height:9%;border:0;background:transparent;cursor:pointer}
-.intro{padding:18px 16px 8px;text-align:center}
-.intro .script{font:clamp(42px,10vw,64px)/1.15 'Great Vibes',cursive;color:#8b6b27}
-.intro p{font:600 17px 'Playfair Display',serif;letter-spacing:.12em;color:var(--wine)}
-.family-card,.event-card,.message-card{margin:22px 14px 30px;padding:30px 20px;text-align:center;border:6px double var(--gold);border-radius:30px;background:linear-gradient(145deg,#fffdf5 0%,#fff8ef 45%,#faeaf0 100%);box-shadow:0 12px 28px #6b12381c;position:relative;overflow:hidden}
-.family-card:before,.event-card:before,.message-card:before{content:"✿  ❧  ✦  ❧  ✿";display:block;color:var(--gold);font-size:22px;letter-spacing:8px;margin-bottom:14px}
-.family-card .eyebrow{font:600 15px 'Playfair Display',serif;letter-spacing:.12em;color:var(--wine)}
-.family-card .name{font:clamp(42px,10vw,62px)/1.1 'Great Vibes',cursive;color:#174a78;margin:8px 0}
-.family-card .detail{font-size:clamp(19px,4.8vw,25px);line-height:1.25;color:#65462f}
-.family-card .weds{font:600 17px 'Playfair Display',serif;letter-spacing:.2em;color:var(--wine);margin:15px}
-.family-card .divider{color:var(--gold);font-size:24px;margin:12px}
-.family-card .couple{width:100%;max-height:360px;object-fit:contain;margin-top:12px;border-radius:18px}
-.event-card{padding:32px 20px 28px}
-.event-card .script{font:clamp(46px,11vw,70px)/1.15 'Great Vibes',cursive;color:#9a7626}
-.event-card .date{font:600 clamp(18px,4.5vw,25px)/1.5 'Playfair Display',serif;color:var(--green);margin:16px 0}
-.event-card .orn{font-size:24px;color:var(--gold);letter-spacing:.25em;margin:12px 0}
-.event-card .sub{font-size:18px;color:#735b45}
-.event-card.photo{padding:0;overflow:hidden}
-.event-card.photo img{width:100%;max-height:440px;object-fit:cover;display:block}
-.event-card.photo .photo-caption{padding:22px 15px 28px}
-.event-card .venue-name{font:600 clamp(17px,4vw,22px) 'Playfair Display',serif;color:var(--deep);letter-spacing:.04em}
-.map-button{display:block;width:min(100%,430px);margin:16px auto 0;padding:13px 18px;border:4px double var(--wine);border-radius:32px;background:linear-gradient(90deg,#f8df76,#dca600);color:var(--wine);font:600 17px 'Playfair Display',serif;text-decoration:none;box-shadow:0 5px 14px #6b123822}
-.message-card{padding:35px 22px}
-.message-card .script{font:clamp(40px,10vw,60px)/1.15 'Great Vibes',cursive;color:#9a7626}
-.message-card p{font-size:clamp(19px,4.6vw,24px);line-height:1.45;color:#673c50}
-.message-card .names{font:clamp(27px,7vw,38px) 'Great Vibes',cursive;color:var(--wine);line-height:1.35}
-.scratch{margin:0 auto 24px}
-.scratch img{display:block;width:100%;height:auto}
-.fixed{position:fixed;bottom:15px;width:58px;height:58px;border:3px solid var(--gold);border-radius:50%;z-index:10;box-shadow:0 5px 16px #0003}
-.down{left:15px;background:var(--wine);color:#ffe7a3;font-size:20px}
-.music{right:15px;background:repeating-radial-gradient(circle,#210a19 0 5px,#4b1835 6px 9px);color:#f8d65d;font-size:24px}
-.music.playing{animation:spin 3s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media(min-width:700px){.hero{min-height:900px}.hero>img{height:900px}}
+html{scroll-behavior:smooth;background:#fff8ec}
+body{margin:0;background:linear-gradient(180deg,#fffaf0,#f8efff 55%,#fffaf0);font-family:Georgia,serif;color:#4a1c24;overflow-x:hidden}
+.page{position:relative;width:100%;max-width:780px;margin:0 auto;line-height:0;isolation:isolate}
+.page img{display:block;width:100%;height:auto}
+#opening{min-height:100svh;display:grid;place-items:center;background:#fff7e8;overflow:hidden}
+#opening>img{width:100%;height:100svh;object-fit:cover;object-position:center}
+.open-hit{position:absolute;left:15%;right:15%;bottom:8%;height:8%;border:0;background:transparent;cursor:pointer;border-radius:60px}
+.open-label{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);width:72%;height:8%;display:flex;align-items:center;justify-content:center;pointer-events:none;color:#5b2523;font-size:clamp(12px,3.1vw,21px);letter-spacing:.12em;text-align:center}
+#invitation-pages{display:none}
+#invitation-pages.visible{display:block}
+#invitation-pages .page{padding:0 0 16px}
+.float-controls{position:fixed;z-index:20;bottom:max(14px,env(safe-area-inset-bottom));left:0;right:0;pointer-events:none;display:flex;justify-content:space-between;padding:0 4.5%;max-width:780px;margin:auto}
+.ctrl{pointer-events:auto;width:54px;height:54px;border-radius:50%;border:3px solid #d6aa2d;background:radial-gradient(circle at 50% 50%,#8a0b40 0 62%,#35001e 63%);color:#ffd45a;box-shadow:0 4px 16px #3b12294a;font-size:22px;display:grid;place-items:center;cursor:pointer}
+.ctrl.music{background:radial-gradient(circle,#e4b52c 0 12%,#220018 14% 25%,#4a0028 27% 62%,#190013 64%);font-size:20px}
+.next-hint{pointer-events:auto;align-self:center;border:3px solid #d8b340;border-radius:24px;padding:13px 24px;background:#780a3a;color:#ffe8a2;letter-spacing:.16em;font-size:12px;box-shadow:0 6px 20px #35101d35;cursor:pointer}
+.petal-layer{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden}
+.petal{position:absolute;top:-8vh;opacity:.22;animation:fall linear infinite;filter:blur(.15px);font-size:clamp(12px,2.8vw,22px)}
+@keyframes fall{0%{transform:translate3d(0,-8vh,0) rotate(0deg);opacity:0}12%{opacity:.22}88%{opacity:.18}100%{transform:translate3d(var(--drift),112vh,0) rotate(420deg);opacity:0}}
+.butterfly{position:absolute;z-index:4;pointer-events:none;opacity:.45;animation:floaty 8s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(16px,-22px) rotate(9deg)}}
+.venue-link{position:absolute;left:20%;right:20%;bottom:2.1%;height:6.4%;display:block;border-radius:50px;z-index:3}
+#final-page{position:relative}
+.mood-overlay{position:absolute;left:9.5%;right:9.5%;top:37.2%;height:16.2%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8% 3%;padding:0 2%;z-index:3}
+.mood-overlay button{border:0;background:transparent;border-radius:18px;color:transparent;cursor:pointer}
+.mood-overlay button.selected{outline:3px solid #d3a82c;background:#d6b33b22}
+.wish-overlay{position:absolute;left:10%;right:10%;top:68%;height:10.6%;z-index:3}
+.wish-overlay textarea{width:100%;height:100%;resize:none;border:0;background:transparent;outline:0;color:#6a2944;font:clamp(13px,3.5vw,22px) Georgia,serif;padding:12px}
+.send-overlay{position:absolute;left:4%;right:4%;bottom:1%;height:7%;z-index:4;border:0;background:transparent;cursor:pointer}
+.toast{position:fixed;z-index:30;left:50%;bottom:88px;transform:translateX(-50%);background:#6e0a38;color:#fff5cf;border:1px solid #d8b33d;border-radius:30px;padding:12px 18px;font:14px Georgia,serif;box-shadow:0 6px 20px #0003;display:none;max-width:85vw;text-align:center}
+@media(min-width:781px){.page{box-shadow:0 8px 36px #593b2514}.float-controls{padding:0 22px}}
 </style>
 </head>
 <body>
-<main>
-<section class="page hero" id="opening">
-<img src="assets/opening.jpg" alt="You are invited. Tap to open the wedding invitation">
-<div class="logo-ring"><img src="assets/green-logo.jpg" alt="Zeevan Weds Suresh logo"></div>
-<button class="open" id="openInvitation" aria-label="Tap to open invitation"></button>
-</section>
-
-<div id="invitationContent" hidden>
-<section class="intro">
-<div class="script">Zeevika &amp; Suresh</div>
-<p>WITH THE BLESSINGS OF SATGURU MATA SUDIKSHA JI MAHARAJ</p>
-</section>
-
-<section class="family-card">
-<div class="eyebrow">WITH THE BLESSINGS OF SATGURU MATA SUDIKSHA JI MAHARAJ</div>
-<div class="divider">✿ ❧ ✦ ❧ ✿</div>
-<div class="eyebrow">WEDDING INVITATION</div>
-<div class="name">Zeevika</div>
-<div class="weds">WEDS</div>
-<div class="name">Suresh</div>
-<img class="couple" src="assets/cover-couple.jpg" alt="Zeevika and Suresh wedding portrait">
-</section>
-
-<section class="family-card">
-<div class="eyebrow">WE SOLICIT YOUR GRACIOUS PRESENCE</div>
-<div class="name">Zeevika</div>
-<div class="detail">D/O Sh. Tarsem Lal &amp;<br>Smt. Asha Rani</div>
-<div class="weds">WEDS</div>
-<div class="name">Suresh</div>
-<div class="detail">S/O Sh. Subash Chander &amp;<br>Smt. Gulshan Devi</div>
-<div class="divider">✧ ❧ ✧</div>
-<img class="couple" src="assets/parents-couple.jpg" alt="The couple">
-</section>
-
-<section class="page scratch">
-<img src="assets/scratch.jpg" alt="Save the date">
-</section>
-
-<section class="event-card">
-<div class="script">Satsang</div>
-<div class="date">9 January 2027<br>1:00 PM – 2:30 PM</div>
-<div class="orn">❧ ✦ ❧</div>
-<div class="script">Preet Bhoj</div>
-<div class="date">3:00 PM onwards</div>
-<div class="orn">🪷 ✨ 🪔</div>
-<div class="sub">With love and blessings, we look forward to your presence.</div>
-</section>
-
-<section class="event-card">
-<div class="script">Geet / Tappe</div>
-<div class="date">11 January 2027<br>6:00 PM onwards</div>
-<div class="orn">❧ ✦ 🎶 ✦ ❧</div>
-<div class="sub">A day of traditions, music and joyful celebrations.</div>
-</section>
-
-<section class="event-card photo">
-<img src="assets/haldi-couple.jpg" alt="The couple at their Haldi celebration">
-<div class="photo-caption">
-<div class="script">Haldi Ceremony</div>
-<div class="date">17 January 2027<br>11:00 AM onwards</div>
-<div class="orn">🌼 ✦ 🌿 ✦ 🌼</div>
+<div class="petal-layer" id="petals" aria-hidden="true"></div>
+<div class="page" id="opening">
+  <img src="assets/opening.png" alt="Zeevi weds Suresh — You are invited">
+  <button class="open-hit" id="openInvite" aria-label="Tap to open invitation"></button>
+  <div class="open-label">▶ TAP TO OPEN INVITATION</div>
 </div>
-</section>
 
-<section class="event-card">
-<div class="script">Mehndi Ceremony</div>
-<div class="date">17 January 2027<br>6:00 PM onwards</div>
-<div class="orn">🌿 ✦ 🌸 ✦ 🌿</div>
-<div class="sub">A celebration filled with colour, music and love.</div>
-<img class="couple" src="assets/cover-couple.jpg" alt="The couple">
-</section>
-
-<section class="event-card photo">
-<img src="assets/parents-couple.jpg" alt="Shagun celebration couple portrait">
-<div class="photo-caption">
-<div class="script">Shagun Day</div>
-<div class="date">Saturday, 16 January 2027<br>12:00 PM onwards</div>
-<div class="orn">✿ ❧ ✦ ❧ ✿</div>
-</div>
-</section>
-
-<section class="event-card">
-<div class="venue-name">MEHTA PALACE (KALIBARI), KATHUA</div>
-<a class="map-button" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Mehta+Palace+Kalibari+Kathua">VIEW LOCATION 📍</a>
-</section>
-
-<section class="event-card photo">
-<img src="assets/cover-couple.jpg" alt="Wedding couple">
-<div class="photo-caption">
-<div class="script">Wedding Ceremony</div>
-<div class="date">Monday, 18 January 2027<br>6:00 PM</div>
-<div class="venue-name">BMS FARM, JATWAL</div>
-<div class="orn">✿ ❧ ✦ ❧ ✿</div>
-<div class="sub">Dinner · With best compliments from Hansa &amp; Kashav Families</div>
-</div>
-</section>
-
-<section class="event-card">
-<div class="venue-name">BMS FARM, JATWAL</div>
-<a class="map-button" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=BMS+Farm+Jatwal+Kathua">VIEW LOCATION 📍</a>
-</section>
-
-<section class="event-card photo">
-<img src="assets/cover-couple.jpg" alt="Zeevika and Suresh reception portrait">
-<div class="photo-caption">
-<div class="script">Reception</div>
-<div class="date">Tuesday, 19 January 2027<br>6:00 PM onwards</div>
-<div class="venue-name">SK FARM (KALIBARI), KATHUA</div>
-</div>
-</section>
-
-<section class="event-card">
-<div class="venue-name">SK FARM (KALIBARI), KATHUA</div>
-<a class="map-button" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=SK+Farm+Kalibari+Kathua">VIEW LOCATION 📍</a>
-</section>
-
-<section class="message-card">
-<div class="script">Our Behna Is Getting Married!</div>
-<p>No excuses, no last-minute plans…<br>The celebrations are waiting for YOU! 🥳</p>
-<p>So please come and make our Behna’s big day extra special! ❤️</p>
-<p>With Love,</p>
-<div class="names">Samiksha, Mohit,<br>Sudhiksha &amp; Sehaj 💕</div>
-<div class="orn">♥</div>
-</section>
-</div>
+<main id="invitation-pages">
+  <section class="page" id="cover"><img src="assets/cover.png" alt="Wedding invitation of Zeevika and Suresh"></section>
+  <section class="page" id="invitation"><img src="assets/invitation.png" alt="Wedding invitation with Zeevika and Suresh and their parents"></section>
+  <section class="page" id="save-date"><img src="assets/save-the-date.png" alt="Save the date — 18 January 2027"></section>
+  <section class="page" id="satsang"><img src="assets/satsang-preet-bhoj.png" alt="Satsang and Preet Bhoj — 9 January 2027"></section>
+  <section class="page" id="geet-tappe"><img src="assets/geet-tappe.png" alt="Geet and Tappe — 11 January 2027"></section>
+  <section class="page" id="shagun">
+    <img src="assets/shagun.png" alt="Shagun day — 16 January 2027, Mehta Palace, Kalibari, Kathua">
+    <a class="venue-link" href="https://www.google.com/maps/dir/?api=1&destination=9GX3%2BVQ7%2C+Saraswati+Vihar%2C+Kalibari%2C+Kathua+184104" target="_blank" rel="noopener" aria-label="View Mehta Palace location on Google Maps"></a>
+  </section>
+  <section class="page" id="haldi"><img src="assets/haldi.png" alt="Zeevi's Haldi ceremony — 17 January 2027"></section>
+  <section class="page" id="mehndi"><img src="assets/mehndi.png" alt="Zeevi's Mehndi — 17 January 2027"></section>
+  <section class="page" id="wedding">
+    <img src="assets/wedding.png" alt="Wedding ceremony — 18 January 2027, BMS Farm, Jatwal">
+    <a class="venue-link" href="https://www.google.com/maps/dir/?api=1&destination=G5PC%2BF7G%2C+Chanori%2C+Jatwal%2C+Jammu+and+Kashmir+184121" target="_blank" rel="noopener" aria-label="View BMS Farm location on Google Maps"></a>
+  </section>
+  <section class="page" id="reception">
+    <img src="assets/reception.png" alt="Reception — 19 January 2027, SK Farm, Kalibari, Kathua">
+    <a class="venue-link" href="https://www.google.com/maps/dir/?api=1&destination=SK+Farms%2C+National+Highway%2C+Kalibari%2C+Kathua%2C+Jammu+and+Kashmir+184104" target="_blank" rel="noopener" aria-label="View SK Farm location on Google Maps"></a>
+  </section>
+  <section class="page" id="doli"><img src="assets/doli.png" alt="Doli — 19 January 2027, Loukhli home"></section>
+  <section class="page" id="behna"><img src="assets/behna.png" alt="Our Behna is getting married — with love from Samiksha, Mohit, Sudhiksha and Sehaj"></section>
+  <section class="page" id="final-page">
+    <img src="assets/celebrate.png" alt="Celebrate our joy together — choose your wedding mood and send wishes">
+    <div class="mood-overlay" role="group" aria-label="Your wedding mood">
+      <button type="button" data-mood="The Feast">The Feast</button>
+      <button type="button" data-mood="The Dance Floor">The Dance Floor</button>
+      <button type="button" data-mood="The Love & Blessings">The Love and Blessings</button>
+      <button type="button" data-mood="All of It">All of It</button>
+    </div>
+    <div class="wish-overlay"><textarea id="wishText" aria-label="Write your heartfelt wishes" placeholder="Write your heartfelt wishes here..."></textarea></div>
+    <button class="send-overlay" id="sendLove" aria-label="Send love"></button>
+  </section>
 </main>
 
+<div class="float-controls" id="controls" hidden>
+  <button class="ctrl" id="prevNext" title="Scroll to next page" aria-label="Scroll to next page">▼</button>
+  <button class="next-hint" id="scrollDown">SCROLL DOWN　⌄</button>
+  <button class="ctrl music" id="musicToggle" title="Play or pause music" aria-label="Play or pause music">♫</button>
+</div>
+<div class="toast" id="toast" role="status"></div>
 <audio id="song" src="assets/ikko-rang.mp3" preload="auto" loop></audio>
-<button class="fixed down" id="down" aria-label="Scroll down" hidden>▼</button>
-<button class="fixed music" id="music" aria-label="Play or pause music">♫</button>
-
 <script>
-const song=document.getElementById('song');
-const music=document.getElementById('music');
-const content=document.getElementById('invitationContent');
+const pages=[...document.querySelectorAll('#invitation-pages .page')];
 const opening=document.getElementById('opening');
-const down=document.getElementById('down');
-
-async function playSong(){
-try{
-await song.play();
-music.classList.add('playing');
-}catch(err){
-music.classList.remove('playing');
-}
-}
-
-document.getElementById('openInvitation').addEventListener('click',async()=>{
-content.hidden=false;
-down.hidden=false;
-opening.hidden=true;
-window.scrollTo({top:0,behavior:'smooth'});
-await playSong();
+const content=document.getElementById('invitation-pages');
+const controls=document.getElementById('controls');
+const song=document.getElementById('song');
+const musicToggle=document.getElementById('musicToggle');
+const toast=document.getElementById('toast');
+let selectedMood='';
+let toastTimer;
+function showToast(message){toast.textContent=message;toast.style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.style.display='none',3200)}
+document.getElementById('openInvite').addEventListener('click',async()=>{
+  content.classList.add('visible'); controls.hidden=false;
+  opening.style.display='none';
+  window.scrollTo({top:0,behavior:'instant'});
+  try{await song.play();musicToggle.textContent='Ⅱ'}catch(e){musicToggle.textContent='♫'}
 });
-
-music.addEventListener('click',()=>{
-if(song.paused){
-playSong();
-}else{
-song.pause();
-music.classList.remove('playing');
-}
+function toggleMusic(){if(song.paused){song.play().then(()=>musicToggle.textContent='Ⅱ').catch(()=>showToast('Tap the music button again to start the song.'))}else{song.pause();musicToggle.textContent='♫'}}
+musicToggle.addEventListener('click',toggleMusic);
+function nextPage(){let i=pages.findIndex(p=>p.getBoundingClientRect().bottom>window.innerHeight*.45);let target=pages[Math.min(pages.length-1,Math.max(0,i+1))];if(target)target.scrollIntoView({behavior:'smooth',block:'start'})}
+document.getElementById('prevNext').addEventListener('click',nextPage);
+document.getElementById('scrollDown').addEventListener('click',nextPage);
+document.querySelectorAll('[data-mood]').forEach(b=>b.addEventListener('click',()=>{selectedMood=b.dataset.mood;document.querySelectorAll('[data-mood]').forEach(x=>x.classList.toggle('selected',x===b));}));
+document.getElementById('sendLove').addEventListener('click',()=>{
+ const wish=document.getElementById('wishText').value.trim();
+ if(!selectedMood&&!wish){showToast('Choose your wedding mood or leave a little wish ❤️');return}
+ try{localStorage.setItem('zeevika-suresh-guest-wish',JSON.stringify({mood:selectedMood,wish,createdAt:new Date().toISOString()}))}catch(e){}
+ showToast('Thank you for sending love! ❤️ Your message is saved on this device.');
 });
-
-down.addEventListener('click',()=>{
-window.scrollBy({top:Math.max(innerHeight*.82,500),behavior:'smooth'});
-});
+const petalLayer=document.getElementById('petals');
+const symbols=['🌸','🌼','✨','💗','🦋'];
+for(let i=0;i<17;i++){const s=document.createElement('span');s.className='petal';s.textContent=symbols[i%symbols.length];s.style.left=(Math.random()*100)+'%';s.style.animationDuration=(17+Math.random()*19)+'s';s.style.animationDelay=(-Math.random()*28)+'s';s.style.setProperty('--drift',((Math.random()-.5)*120)+'px');petalLayer.appendChild(s)}
 </script>
 </body>
 </html>
+
