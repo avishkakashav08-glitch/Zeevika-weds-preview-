@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff8ec">
+<title>Zeevika &amp; Suresh | Wedding Invitation</title>
+<style>
+:root{--wine:#790b3b;--gold:#d7aa28;--cream:#fff8ec}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#fff8ec}
+body{margin:0;background:linear-gradient(180deg,#fffaf0,#f8efff 55%,#fffaf0);font-family:Georgia,serif;color:#4a1c24;overflow-x:hidden}
+.page{position:relative;width:100%;max-width:780px;margin:0 auto;line-height:0;isolation:isolate}
+.page img{display:block;width:100%;height:auto}
+#opening{min-height:100svh;display:grid;place-items:center;background:#fff7e8;overflow:hidden}
+#opening>img{width:100%;height:100svh;object-fit:cover;object-position:center}
+.open-hit{position:absolute;left:12%;right:12%;bottom:5%;height:11%;border:0;background:transparent;cursor:pointer;border-radius:60px;-webkit-tap-highlight-color:transparent;outline:none}
+.open-label{display:none}
+#invitation-pages{display:none}
+#invitation-pages.visible{display:block}
+#invitation-pages .page{padding:0 0 16px}
+.float-controls{position:fixed;z-index:20;bottom:max(14px,env(safe-area-inset-bottom));left:0;right:0;pointer-events:none;display:flex;justify-content:space-between;padding:0 4.5%;max-width:780px;margin:auto}
+.ctrl{pointer-events:auto;width:54px;height:54px;border-radius:50%;border:3px solid #d6aa2d;background:radial-gradient(circle at 50% 50%,#8a0b40 0 62%,#35001e 63%);color:#ffd45a;box-shadow:0 4px 16px #3b12294a;font-size:22px;display:grid;place-items:center;cursor:pointer}
+.ctrl.music{background:radial-gradient(circle,#e4b52c 0 12%,#220018 14% 25%,#4a0028 27% 62%,#190013 64%);font-size:20px}
+.next-hint{pointer-events:auto;align-self:center;border:3px solid #d8b340;border-radius:24px;padding:13px 24px;background:#780a3a;color:#ffe8a2;letter-spacing:.16em;font-size:12px;box-shadow:0 6px 20px #35101d35;cursor:pointer}
+.petal-layer{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden}
+.petal{position:absolute;top:-8vh;opacity:.22;animation:fall linear infinite;filter:blur(.15px);font-size:clamp(12px,2.8vw,22px)}
+@keyframes fall{0%{transform:translate3d(0,-8vh,0) rotate(0deg);opacity:0}12%{opacity:.22}88%{opacity:.18}100%{transform:translate3d(var(--drift),112vh,0) rotate(420deg);opacity:0}}
+.butterfly{position:absolute;z-index:4;pointer-events:none;opacity:.45;animation:floaty 8s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(16px,-22px) rotate(9deg)}}
+.venue-link{position:absolute;left:22%;right:22%;bottom:4.5%;height:7.2%;display:block;border-radius:50px;z-index:10;pointer-events:auto;cursor:pointer;background:transparent;border:0;outline:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#final-page{position:relative}
+.mood-overlay{position:absolute;left:9.5%;right:9.5%;top:37.2%;height:16.2%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8% 3%;padding:0 2%;z-index:3}
+.mood-overlay button{border:0;background:transparent;border-radius:18px;color:transparent;cursor:pointer}
+.mood-overlay button.selected{outline:3px solid #d3a82c;background:#d6b33b22}
+.wish-overlay{position:absolute;left:10%;right:10%;top:69.1%;height:9.5%;z-index:6}
+.wish-overlay textarea{display:block;width:100%;height:100%;resize:none;border:0;background:transparent;outline:0;color:#6a2944;font:clamp(13px,3.5vw,22px)/1.35 Georgia,serif;padding:10px 14px;line-height:1.35;overflow:auto;text-align:left;vertical-align:top;-webkit-tap-highlight-color:transparent}
+.wish-overlay textarea::placeholder{color:transparent}
+.send-overlay{position:absolute;left:5%;right:5%;bottom:1.1%;height:7.2%;z-index:12;border:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent;outline:none;touch-action:manipulation}
+.toast{position:fixed;z-index:30;left:50%;bottom:88px;transform:translateX(-50%);background:#6e0a38;color:#fff5cf;border:1px solid #d8b33d;border-radius:30px;padding:12px 18px;font:14px Georgia,serif;box-shadow:0 6px 20px #0003;display:none;max-width:85vw;text-align:center}
+@media(min-width:781px){.page{box-shadow:0 8px 36px #593b2514}.float-controls{padding:0 22px}}
+</style>
+</head>
+<body>
+<div class="petal-layer" id="petals" aria-hidden="true"></div>
+<div class="page" id="opening">
+  <img src="assets/opening.png" alt="Zeevi weds Suresh — You are invited">
+  <button class="open-hit" id="openInvite" aria-label="Tap to open invitation"></button>
+  <div class="open-label">▶ TAP TO OPEN INVITATION</div>
+</div>
+
+<main id="invitation-pages">
+  <section class="page" id="cover"><img src="assets/cover.png" alt="Wedding invitation of Zeevika and Suresh"></section>
+  <section class="page" id="invitation"><img src="assets/invitation.png" alt="Wedding invitation with Zeevika and Suresh and their parents"></section>
+  <section class="page" id="save-date"><img src="assets/save-the-date.png" alt="Save the date — 18 January 2027"></section>
+  <section class="page" id="satsang"><img src="assets/satsang-preet-bhoj.png" alt="Satsang and Preet Bhoj — 9 January 2027"></section>
+  <section class="page" id="geet-tappe"><img src="assets/geet-tappe.png" alt="Geet and Tappe — 11 January 2027"></section>
+  <section class="page" id="shagun">
+    <img src="assets/shagun.png" alt="Shagun day — 16 January 2027, Mehta Palace, Kalibari, Kathua">
+    <a class="venue-link" href="https://www.google.com/maps/search/?api=1&query=Mehta+Palace%2C+Kalibari%2C+Kathua%2C+Jammu+and+Kashmir+184104" target="_blank" rel="noopener noreferrer" aria-label="View Mehta Palace location on Google Maps"></a>
+  </section>
+  <section class="page" id="haldi"><img src="assets/haldi.png" alt="Zeevi's Haldi ceremony — 17 January 2027"></section>
+  <section class="page" id="mehndi"><img src="assets/mehndi.png" alt="Zeevi's Mehndi — 17 January 2027"></section>
+  <section class="page" id="wedding">
+    <img src="assets/wedding.png" alt="Wedding ceremony — 18 January 2027, BMS Farm, Jatwal">
+    <a class="venue-link" href="https://www.google.com/maps/search/?api=1&query=BMS+Farm%2C+Jatwal%2C+Jammu+and+Kashmir+184121" target="_blank" rel="noopener noreferrer" aria-label="View BMS Farm location on Google Maps"></a>
+  </section>
+  <section class="page" id="reception">
+    <img src="assets/reception.png" alt="Reception — 19 January 2027, SK Farm, Kalibari, Kathua">
+    <a class="venue-link" href="https://www.google.com/maps/search/?api=1&query=SK+Farm%2C+Kalibari%2C+Kathua%2C+Jammu+and+Kashmir+184104" target="_blank" rel="noopener noreferrer" aria-label="View SK Farm location on Google Maps"></a>
+  </section>
+  <section class="page" id="doli"><img src="assets/doli.png" alt="Doli — 19 January 2027, Loukhli home"></section>
+  <section class="page" id="behna"><img src="assets/behna.png" alt="Our Behna is getting married — with love from Samiksha, Mohit, Sudhiksha and Sehaj"></section>
+  <section class="page" id="final-page">
+    <img src="assets/celebrate.png" alt="Celebrate our joy together — choose your wedding mood and send wishes">
+    <div class="mood-overlay" role="group" aria-label="Your wedding mood">
+      <button type="button" data-mood="The Feast">The Feast</button>
+      <button type="button" data-mood="The Dance Floor">The Dance Floor</button>
+      <button type="button" data-mood="The Love & Blessings">The Love and Blessings</button>
+      <button type="button" data-mood="All of It">All of It</button>
+    </div>
+    <div class="wish-overlay"><textarea id="wishText" aria-label="Write your heartfelt wishes" placeholder="Write your heartfelt wishes here..."></textarea></div>
+    <button class="send-overlay" id="sendLove" aria-label="Send love"></button>
+  </section>
+</main>
+
+<div class="float-controls" id="controls" hidden>
+  <button class="ctrl" id="prevNext" title="Scroll to next page" aria-label="Scroll to next page">▼</button>
+  <button class="next-hint" id="scrollDown">SCROLL DOWN　⌄</button>
+  <button class="ctrl music" id="musicToggle" title="Play or pause music" aria-label="Play or pause music">♫</button>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<audio id="song" src="assets/ikko-rang.mp3" preload="auto" loop></audio>
+<script>
+const pages=[...document.querySelectorAll('#invitation-pages .page')];
+const opening=document.getElementById('opening');
+const content=document.getElementById('invitation-pages');
+const controls=document.getElementById('controls');
+const song=document.getElementById('song');
+const musicToggle=document.getElementById('musicToggle');
+const toast=document.getElementById('toast');
+let selectedMood='';
+let toastTimer;
+function showToast(message){toast.textContent=message;toast.style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.style.display='none',3200)}
+document.getElementById('openInvite').addEventListener('click',async()=>{
+  content.classList.add('visible'); controls.hidden=false;
+  opening.style.display='none';
+  window.scrollTo({top:0,behavior:'instant'});
+  try{await song.play();musicToggle.textContent='Ⅱ'}catch(e){musicToggle.textContent='♫'}
+});
+function toggleMusic(){if(song.paused){song.play().then(()=>musicToggle.textContent='Ⅱ').catch(()=>showToast('Tap the music button again to start the song.'))}else{song.pause();musicToggle.textContent='♫'}}
+musicToggle.addEventListener('click',toggleMusic);
+function nextPage(){let i=pages.findIndex(p=>p.getBoundingClientRect().bottom>window.innerHeight*.45);let target=pages[Math.min(pages.length-1,Math.max(0,i+1))];if(target)target.scrollIntoView({behavior:'smooth',block:'start'})}
+document.getElementById('prevNext').addEventListener('click',nextPage);
+document.getElementById('scrollDown').addEventListener('click',nextPage);
+const finalPage=document.getElementById('final-page');
+function updateFloatingControls(){const r=finalPage.getBoundingClientRect();const finalVisible=r.top<window.innerHeight&&r.bottom>0;controls.style.display=finalVisible?'none':'flex'}
+window.addEventListener('scroll',updateFloatingControls,{passive:true});window.addEventListener('resize',updateFloatingControls);updateFloatingControls();
+document.querySelectorAll('[data-mood]').forEach(b=>b.addEventListener('click',()=>{selectedMood=b.dataset.mood;document.querySelectorAll('[data-mood]').forEach(x=>x.classList.toggle('selected',x===b));}));
+document.getElementById('sendLove').addEventListener('click',()=>{
+ const wish=document.getElementById('wishText').value.trim();
+ if(!selectedMood&&!wish){showToast('Choose your wedding mood or leave a little wish ❤️');return}
+ try{localStorage.setItem('zeevika-suresh-guest-wish',JSON.stringify({mood:selectedMood,wish,createdAt:new Date().toISOString()}))}catch(e){}
+ showToast('Thank you for sending love! ❤️ Your message is saved on this device.');
+});
+const petalLayer=document.getElementById('petals');
+const symbols=['🌸','🌼','✨','💗','🦋'];
+for(let i=0;i<17;i++){const s=document.createElement('span');s.className='petal';s.textContent=symbols[i%symbols.length];s.style.left=(Math.random()*100)+'%';s.style.animationDuration=(17+Math.random()*19)+'s';s.style.animationDelay=(-Math.random()*28)+'s';s.style.setProperty('--drift',((Math.random()-.5)*120)+'px');petalLayer.appendChild(s)}
+</script>
+</body>
+</html>
