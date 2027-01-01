@@ -28,14 +28,15 @@ body{margin:0;background:linear-gradient(180deg,#fffaf0,#f8efff 55%,#fffaf0);fon
 @keyframes fall{0%{transform:translate3d(0,-8vh,0) rotate(0deg);opacity:0}12%{opacity:.22}88%{opacity:.18}100%{transform:translate3d(var(--drift),112vh,0) rotate(420deg);opacity:0}}
 .butterfly{position:absolute;z-index:4;pointer-events:none;opacity:.45;animation:floaty 8s ease-in-out infinite}
 @keyframes floaty{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(16px,-22px) rotate(9deg)}}
-.venue-link{position:absolute;left:20%;right:20%;bottom:2.1%;height:6.4%;display:block;border-radius:50px;z-index:3}
+.venue-link{position:absolute;left:13%;right:13%;bottom:4.2%;height:8.2%;display:block;border-radius:50px;z-index:10;pointer-events:auto;cursor:pointer}
 #final-page{position:relative}
 .mood-overlay{position:absolute;left:9.5%;right:9.5%;top:37.2%;height:16.2%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8% 3%;padding:0 2%;z-index:3}
 .mood-overlay button{border:0;background:transparent;border-radius:18px;color:transparent;cursor:pointer}
 .mood-overlay button.selected{outline:3px solid #d3a82c;background:#d6b33b22}
-.wish-overlay{position:absolute;left:10%;right:10%;top:68%;height:10.6%;z-index:3}
-.wish-overlay textarea{width:100%;height:100%;resize:none;border:0;background:transparent;outline:0;color:#6a2944;font:clamp(13px,3.5vw,22px) Georgia,serif;padding:12px}
-.send-overlay{position:absolute;left:4%;right:4%;bottom:1%;height:7%;z-index:4;border:0;background:transparent;cursor:pointer}
+.wish-overlay{position:absolute;left:10%;right:10%;top:68.2%;height:10.2%;z-index:6}
+.wish-overlay textarea{display:block;width:100%;height:100%;resize:none;border:0;background:transparent;outline:0;color:#6a2944;font:clamp(13px,3.5vw,22px)/1.35 Georgia,serif;padding:12px 14px;line-height:1.35;overflow:auto}
+.wish-overlay textarea::placeholder{color:transparent}
+.send-overlay{position:absolute;left:4%;right:4%;bottom:1.5%;height:8%;z-index:12;border:0;background:transparent;cursor:pointer}
 .toast{position:fixed;z-index:30;left:50%;bottom:88px;transform:translateX(-50%);background:#6e0a38;color:#fff5cf;border:1px solid #d8b33d;border-radius:30px;padding:12px 18px;font:14px Georgia,serif;box-shadow:0 6px 20px #0003;display:none;max-width:85vw;text-align:center}
 @media(min-width:781px){.page{box-shadow:0 8px 36px #593b2514}.float-controls{padding:0 22px}}
 </style>
@@ -56,17 +57,17 @@ body{margin:0;background:linear-gradient(180deg,#fffaf0,#f8efff 55%,#fffaf0);fon
   <section class="page" id="geet-tappe"><img src="assets/geet-tappe.png" alt="Geet and Tappe — 11 January 2027"></section>
   <section class="page" id="shagun">
     <img src="assets/shagun.png" alt="Shagun day — 16 January 2027, Mehta Palace, Kalibari, Kathua">
-    <a class="venue-link" href="https://www.google.com/maps/dir/?api=1&destination=9GX3%2BVQ7%2C+Saraswati+Vihar%2C+Kalibari%2C+Kathua+184104" target="_blank" rel="noopener" aria-label="View Mehta Palace location on Google Maps"></a>
+    <a class="venue-link" href="https://www.google.com/maps/search/?api=1&query=Mehta+Palace%2C+Kalibari%2C+Kathua%2C+Jammu+and+Kashmir+184104" target="_blank" rel="noopener" aria-label="View Mehta Palace location on Google Maps"></a>
   </section>
   <section class="page" id="haldi"><img src="assets/haldi.png" alt="Zeevi's Haldi ceremony — 17 January 2027"></section>
   <section class="page" id="mehndi"><img src="assets/mehndi.png" alt="Zeevi's Mehndi — 17 January 2027"></section>
   <section class="page" id="wedding">
     <img src="assets/wedding.png" alt="Wedding ceremony — 18 January 2027, BMS Farm, Jatwal">
-    <a class="venue-link" href="https://www.google.com/maps/dir/?api=1&destination=G5PC%2BF7G%2C+Chanori%2C+Jatwal%2C+Jammu+and+Kashmir+184121" target="_blank" rel="noopener" aria-label="View BMS Farm location on Google Maps"></a>
+    <a class="venue-link" href="https://www.google.com/maps/search/?api=1&query=BMS+Farm%2C+Jatwal%2C+Jammu+and+Kashmir+184121" target="_blank" rel="noopener" aria-label="View BMS Farm location on Google Maps"></a>
   </section>
   <section class="page" id="reception">
     <img src="assets/reception.png" alt="Reception — 19 January 2027, SK Farm, Kalibari, Kathua">
-    <a class="venue-link" href="https://www.google.com/maps/dir/?api=1&destination=SK+Farms%2C+National+Highway%2C+Kalibari%2C+Kathua%2C+Jammu+and+Kashmir+184104" target="_blank" rel="noopener" aria-label="View SK Farm location on Google Maps"></a>
+    <a class="venue-link" href="https://www.google.com/maps/search/?api=1&query=SK+Farm%2C+Kalibari%2C+Kathua%2C+Jammu+and+Kashmir+184104" target="_blank" rel="noopener" aria-label="View SK Farm location on Google Maps"></a>
   </section>
   <section class="page" id="doli"><img src="assets/doli.png" alt="Doli — 19 January 2027, Loukhli home"></section>
   <section class="page" id="behna"><img src="assets/behna.png" alt="Our Behna is getting married — with love from Samiksha, Mohit, Sudhiksha and Sehaj"></section>
@@ -112,6 +113,8 @@ musicToggle.addEventListener('click',toggleMusic);
 function nextPage(){let i=pages.findIndex(p=>p.getBoundingClientRect().bottom>window.innerHeight*.45);let target=pages[Math.min(pages.length-1,Math.max(0,i+1))];if(target)target.scrollIntoView({behavior:'smooth',block:'start'})}
 document.getElementById('prevNext').addEventListener('click',nextPage);
 document.getElementById('scrollDown').addEventListener('click',nextPage);
+const finalPage=document.getElementById('final-page');
+if('IntersectionObserver' in window){const finalObserver=new IntersectionObserver(entries=>{const visible=entries.some(e=>e.isIntersecting);controls.style.display=visible?'none':'flex';},{threshold:0.18});finalObserver.observe(finalPage)}
 document.querySelectorAll('[data-mood]').forEach(b=>b.addEventListener('click',()=>{selectedMood=b.dataset.mood;document.querySelectorAll('[data-mood]').forEach(x=>x.classList.toggle('selected',x===b));}));
 document.getElementById('sendLove').addEventListener('click',()=>{
  const wish=document.getElementById('wishText').value.trim();
